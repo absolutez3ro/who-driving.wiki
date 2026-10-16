@@ -224,4 +224,22 @@ switch (condition)
 
 - Используйте **промежуточные переменные** для упрощения сложных выражений.
 
-  - Если у вас есть сложное выражение, его можно легче понять, если разделить его на подвыражения, присвоив их промежуточным переменным с именами, описывающими значение подвыражения в контексте родительского выражения. Например: ??? утрачено
+  - Если у вас есть сложное выражение, его можно легче понять, если разделить его на подвыражения, присвоив их промежуточным переменным с именами, описывающими значение подвыражения в контексте родительского выражения. Например:
+
+```
+  if ((Blah->BlahP->WindowExists->Etc && Stuff) &&
+      !(bPlayerExists && bGameStarted && bPlayerStillHasPawn &&
+      IsTuesday())))
+  {
+      DoSomething();
+  }
+```
+Лучше заменить на:
+```
+const bool bIsLegalWindow = Blah->BlahP->WindowExists->Etc && Stuff;
+const bool bIsPlayerDead = bPlayerExists && bGameStarted && bPlayerStillHasPawn && IsTuesday();
+if (bIsLegalWindow && !bIsPlayerDead)
+{
+    DoSomething();
+}
+```
