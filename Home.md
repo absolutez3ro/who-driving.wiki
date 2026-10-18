@@ -4,4 +4,4 @@ Welcome to the who-driving wiki!
 
 тест
 - [ ] 123
-- [ ] 12333
+- [x] 12333
