@@ -2,7 +2,7 @@
 
 [[Home]]
 
-**Дизайн-Документация**
+**Дизайн документация**
   * [[Concept Document]]
   * [[Wiki-GDD]]
     * [[Page template]]
