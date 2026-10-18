@@ -8,7 +8,7 @@
     * [[Page template]]
 
 
-**Техническая часть**
+**Техническая документация**
   * [[Code Style]]
   * [[Technical Approach]]
   * [[LAN Structure]]
