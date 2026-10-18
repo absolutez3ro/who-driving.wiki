@@ -5,7 +5,7 @@
 **Дизайн-Документация**
   * [[Concept Document]]
   * [[Wiki-GDD]]
-    * [[Wiki-GDD page template]]
+    * [[Page template]]
 
 
 **Техническая часть**
