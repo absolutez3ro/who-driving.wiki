@@ -4,7 +4,7 @@
 - [x] planned
 - [ ] in progress
 - [ ] implemented
-- [ ] changed
+- [ ] on revision
 - [ ] cut
 
 ### Цель
