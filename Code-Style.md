@@ -249,3 +249,7 @@ if (bIsLegalWindow && !bIsPlayerDead)
     DoSomething();
 }
 ```
+
+## 6. Именование Blueprints
+Название Blueprint должно начинаться с префикса, обозначающего принадлежность к разновидности Blueprint и является аббревиатурой этой разновидности. Например: BP(Blueprint), DA(Data Asset), MI(Material Instance) и т.д. После префикса следует символ нижнего подчёркивания ("_"), но далее именование происходит в формате CamelCase. Например: BP_PlayerController, BP_RedLight, MI_SilverColor и т.п.
+Если Blueprint наследуется от C++ класса, созданного программистом, то первой буквой после префикса является буква G. Например: BP_GPlayerCar, BP_GPlayerController и т.п.
