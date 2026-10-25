@@ -2,8 +2,8 @@
 
 **Статус:**
 - [ ] planned
-- [x] in progress
-- [ ] implemented
+- [ ] in progress
+- [x] implemented
 - [ ] on revision
 - [ ] cut
 
