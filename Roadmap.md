@@ -4,17 +4,22 @@
 **Статус:** В работе
 
 **План/Факт:**
-- [x] Сетевая составляющая в LAN формате - первая таска по сетевухе была в джире, сопутствующие таски https://github.com/absolutez3ro/who-driving/issues/7 https://github.com/absolutez3ro/who-driving/issues/14
+- [x] Сетевая составляющая в LAN формате - первая таска по сетевухе была в джире, сопутствующие таски 
+  * https://github.com/absolutez3ro/who-driving/issues/7 
+  * https://github.com/absolutez3ro/who-driving/issues/14
 - [x] Контроллер игрока и перемещение внутри машины - таска выполнена, оригинал был в джире
 - [x] Контроллер машины, с использованием физики Chaos Vehicles - таска выполнена, оригинал был в джире
-- [x] Модули машины, включая поломки - https://github.com/absolutez3ro/who-driving/issues/8
+- [x] Модули машины, включая поломки
+  * https://github.com/absolutez3ro/who-driving/issues/8
 - [ ] Ремонт машины, первая итерация без скиллчека -
 - [x] Стрельба, первая черновая итерация - таска выполнена, оригинал был в джире
 - [ ] Враг с базовым поведением, здоровьем и стрельбой в первой итерации -
 - [x] Ошейники без учета направления - таска выполнена, оригинал был в джире
-- [x] Первая версия моделей машин, персонажей - таска на модели была в джире, на текстуры https://github.com/absolutez3ro/who-driving/issues/4
+- [x] Первая версия моделей машин, персонажей - таска на модели была в джире, на текстуры
+  * https://github.com/absolutez3ro/who-driving/issues/4
 - [ ] Грейбокс уровень для теста прототипа - 
-- [x] ГДД - https://github.com/absolutez3ro/who-driving/issues/13
+- [x] ГДД 
+  * https://github.com/absolutez3ro/who-driving/issues/13
 
 ---
 
