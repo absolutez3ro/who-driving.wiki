@@ -27,3 +27,4 @@
 **Организация процессов**
   * [[Git Flow]]
   * [[Meeting Log]]
+  * [[Milestone&Sprints plans]]
