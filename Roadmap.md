@@ -11,13 +11,17 @@
 - [x] Контроллер машины, с использованием физики Chaos Vehicles - таска выполнена, оригинал был в джире
 - [x] Модули машины, включая поломки
   * https://github.com/absolutez3ro/who-driving/issues/8
-- [ ] Ремонт машины, первая итерация без скиллчека -
+- [x] Ремонт машины, первая итерация без скиллчека
+  * https://github.com/absolutez3ro/who-driving/issues/16
 - [x] Стрельба, первая черновая итерация - таска выполнена, оригинал был в джире
-- [ ] Враг с базовым поведением, здоровьем и стрельбой в первой итерации -
+- [x] Враг с базовым поведением, здоровьем и стрельбой в первой итерации
+  * https://github.com/absolutez3ro/who-driving/issues/9
+  * https://github.com/absolutez3ro/who-driving/issues/15
 - [x] Ошейники без учета направления - таска выполнена, оригинал был в джире
 - [x] Первая версия моделей машин, персонажей - таска на модели была в джире, на текстуры
   * https://github.com/absolutez3ro/who-driving/issues/4
-- [ ] Грейбокс уровень для теста прототипа - 
+- [x] Грейбокс уровень для теста прототипа
+  * https://github.com/absolutez3ro/who-driving/issues/17 
 - [x] ГДД 
   * https://github.com/absolutez3ro/who-driving/issues/13
 
