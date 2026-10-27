@@ -1,8 +1,8 @@
 ## Repair System
 
 **Статус:**
-- [x] planned
-- [ ] in progress
+- [ ] planned
+- [x] in progress
 - [ ] implemented
 - [ ] on revision
 - [ ] cut
