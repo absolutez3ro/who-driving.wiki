@@ -43,12 +43,36 @@
 * **Влияет на Game Loop:** Общее здоровье машины является одним из условий поражения. Если `currentCarHealth` падает ниже критического порога (15%), игроки проигрывают.
 
 ### Параметры и тюнинг
-| Параметр | Значение | Где настраивается | Комментарий |
+| Параметр | Значение | Категория в DA | Комментарий |
 |---|---|---|---|
-| `baseCarHealth` | X | Настройки машины/Data Asset | Базовое здоровье автомобиля |
-| `carLoseThreshold` | 15% | Настройки машины | Пороговое значение здоровья машины, при котором игроки проигрывают |
-| `repairThreshold` | 50% | Настройки машины/Data Asset | Порог здоровья, ниже которого модуль можно чинить |
-| `maxModuleHealth` | Разное | Настройки модуля | Максимальное здоровье конкретного модуля |
+| `Base Car Health` | 100.0 | General Values | Базовое здоровье автомобиля |
+| `Max Torque` | 600.0 | General Values | Максимальный крутящий момент двигателя |
+| `Wheel Max Health` | 60.0 | Modules -> Wheels | Максимальное здоровье колеса |
+| `Wheel Repair Threshold` | 0.5 | Modules -> Wheels | Порог здоровья (50%), ниже которого колесо можно чинить |
+| `Wheel Base Repair Cost` | 1 | Modules -> Wheels | Базовая стоимость ремонта колеса в запчастях |
+| `Wheel Destroyed Module Cost Multiplier` | 2.0 | Modules -> Wheels | Множитель стоимости для замены уничтоженного колеса |
+| `Door Max Health` | 60.0 | Modules -> Doors | Максимальное здоровье двери |
+| `Door Repair Threshold` | 0.5 | Modules -> Doors | Порог здоровья (50%), ниже которого дверь можно чинить |
+| `Door Base Repair Cost` | 1 | Modules -> Doors | Базовая стоимость ремонта двери |
+| `Door Destroyed Module Cost Multiplier` | 2.0 | Modules -> Doors | Множитель стоимости для замены уничтоженной двери |
+| `Engine Max Health` | 60.0 | Modules -> Engine | Максимальное здоровье двигателя |
+| `Engine Repair Threshold` | 0.5 | Modules -> Engine | Порог здоровья (50%), ниже которого двигатель можно чинить |
+| `Engine Base Repair Cost` | 2 | Modules -> Engine | Базовая стоимость ремонта двигателя |
+| `Engine Destroyed Cost Multiplier` | 2.0 | Modules -> Engine | Множитель стоимости для замены уничтоженного двигателя |
+| `Steering Wheel Max Health` | 60.0 | Modules -> Steering Wheel | Максимальное здоровье руля |
+| `Steering Wheel Repair Threshold` | 0.5 | Modules -> Steering Wheel | Порог здоровья (50%), ниже которого руль можно чинить |
+| `Steering Wheel Base Repair Cost` | 1 | Modules -> Steering Wheel | Базовая стоимость ремонта руля |
+| `Steering Wheel Destroyed Cost Multiplier` | 2.0 | Modules -> Steering Wheel | Множитель стоимости для замены уничтоженного руля |
+| `Electrician Max Health` | 60.0 | Modules -> Electrician | Максимальное здоровье электроники |
+| `Electrician Repair Threshold` | 0.5 | Modules -> Electrician | Порог здоровья (50%), ниже которого электронику можно чинить |
+| `Electrician Base Repair Cost` | 1 | Modules -> Electrician | Базовая стоимость ремонта электроники |
+| `Electrician Destroyed Cost Multiplier` | 2.0 | Modules -> Electrician | Множитель стоимости для замены уничтоженной электроники |
+| `Broken Wheel Friction Multiplier` | 0.1 | Damage | Множитель сцепления колеса при его уничтожении |
+| `Broken Steering Wheel Angle` | 1.0 | Damage | уточнить |
+| `Broken Engine Torque Multiplier` | 0.5 | Damage | Множитель крутящего момента при уничтожении двигателя |
+| `Broken Engine RPMMultiplier` | 0.5 | Damage | Множитель оборотов двигателя при его уничтожении |
+| `Broken Engine Max Speed` | 5.0 | Damage | уточнить |
+| `Failure Damage Percent` | 10.0 | Skill Check | Процент урона, который получает модуль при провале скиллчека |
 
 ### Открытые вопросы
 
