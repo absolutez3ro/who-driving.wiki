@@ -38,18 +38,40 @@
 * **Взаимодействует с Player:** Если враги уничтожают двери, последующие попадания в дверь начинают наносить урон напрямую игрокам.
 
 ### Параметры и тюнинг
-| Параметр | Значение | Где настраивается | Комментарий |
+
+| Параметр | Значение | Категория в DA | Комментарий |
 |---|---|---|---|
-| `fireRate` | X сек | Data Asset врага | Интервал между выстрелами |
-| `hitChance` | 0.0 - 1.0 | Data Asset врага | Базовая вероятность попадания по машине |
-| `minDamage` | X | Data Asset врага | Минимальный урон за одно попадание |
-| `maxDamage` | X | Data Asset врага | Максимальный урон за одно попадание |
-| `wheelWeight` | X | Настройки распределения | Вес вероятности попадания в колеса |
-| `doorWeight` | X | Настройки распределения | Вес вероятности попадания в двери |
-| `baseHealthWeight` | X | Настройки распределения | Вес вероятности попадания в корпус машины |
-| `steeringWeight` | X | Настройки распределения | Вес вероятности попадания в руль |
-| `engineWeight` | X | Настройки распределения | Вес вероятности попадания в двигатель |
-| `electronicsWeight` | X | Настройки распределения | Вес вероятности попадания в электронику |
+| `maxHp` | 75.0 | Base | Максимальное здоровье врага |
+| `normalEnemyDropMin` | 2 | Base | Минимальный дроп запчастей |
+| `normalEnemyDropMax` | 4 | Base | Максимальный дроп запчастей |
+| `mesh` | SK_Fastbeck | Base | Модель врага |
+| `lookAheadDistance` | 400.0 | Movement | уточнить |
+| `lookAheadTime` | 0.4 | Movement | уточнить |
+| `maxSpeed` | 3000.0 | Movement | Максимальная скорость передвижения |
+| `maxSteerAngle` | 35.0 | Movement | уточнить |
+| `steerInterpSpeed` | 10000.0 | Movement | уточнить |
+| `cornerSlowdown` | 0.3 | Movement | уточнить |
+| `throttleGain` | 0.02 | Movement | уточнить |
+| `brakeGain` | 0.02 | Movement | уточнить |
+| `laneOffset` | 0.0 | Movement | уточнить |
+| `stopDistance` | 500.0 | Movement | уточнить |
+| `roadWidth` | 1700.0 | Movement | уточнить |
+| `catchUpModificator` | 10.0 | Movement | уточнить |
+| `followPlayer` | False | Movement | уточнить |
+| `playerSpeedTreshold` | 10.0 | Movement | уточнить |
+| `hitRange` | 500000.0 | Combat | уточнить |
+| `fireRate` | 30.0 | Combat | Интервал между выстрелами |
+| `hitChance` | 0.07 | Combat | Базовая вероятность попадания по машине |
+| `minDamage` | 2.0 | Combat | Минимальный урон за одно попадание |
+| `maxDamage` | 5.0 | Combat | Максимальный урон за одно попадание |
+| `wheelWeight` | 1.0 | Combat | Вес вероятности попадания в колеса |
+| `doorWeight` | 1.0 | Combat | Вес вероятности попадания в двери |
+| `baseHealthWeight` | 1.0 | Combat | Вес вероятности попадания в корпус машины |
+| `steeringWeight` | 1.0 | Combat | Вес вероятности попадания в руль |
+| `engineWeight` | 1.0 | Combat | Вес вероятности попадания в двигатель |
+| `electronicsWeight` | 1.0 | Combat | Вес вероятности попадания в электронику |
+| `hitSound` | desert-eagle-cs | Audio | Звук попадания |
+| `missSound` | the-whistle-of-a-bullet-flying-past | Audio | Звук промаха |
 
 ### Открытые вопросы
 - [ ] Как именно рассчитывать позицию врага относительно машины, чтобы в будущем разделить урон по направлениям?
