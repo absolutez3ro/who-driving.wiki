@@ -23,6 +23,7 @@
   * [[Code Style]]
   * [[Technical Approach]]
   * [[LAN Structure]]
+  * [[Build Rules]]
 
 **Организация процессов**
   * [[Git Flow]]
