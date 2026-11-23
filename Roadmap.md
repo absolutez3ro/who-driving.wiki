@@ -28,24 +28,36 @@
 ---
 
 ## Майлстоун 3 (27.10 - 24.11)
-**Статус:** В работе
+**Статус:** Выполнен
 
 **План:**
 - [x] Интеграция Steam в сетевую игру - C3 ТН
+  * https://github.com/absolutez3ro/who-driving/issues/19
 - [x] Полноценный ремонт с мини-игрой в виде скиллчека - C3 ТН
+  * https://github.com/absolutez3ro/who-driving/issues/26
 - [x] Хп игроков и механика нокаута - C4 ТН
+  * https://github.com/absolutez3ro/who-driving/issues/34
 - [x] Ресурсы (запчасти и деньги) - C3 ТН
+  * https://github.com/absolutez3ro/who-driving/issues/29
 - [x] Базовая версия прогрессии между уровнями: прокачка авто и оружия - C4 ТН
+  * https://github.com/absolutez3ro/who-driving/issues/35
 - [ ] Второй тип врагов и улучшенное их поведение - C4 ТН
 - [x] Финализация моделей модулей машины - C4
 - [ ] Финальные модели машин врагов - C4
 - [x] Добавление карты повреждений авто - C4 ТН
+  * https://github.com/absolutez3ro/who-driving/issues/37
+  * https://github.com/absolutez3ro/who-driving/issues/38
 - [x] Первая (черновая) версия HUD - C4
+  * https://github.com/absolutez3ro/who-driving/issues/44
 - [ ] Шейдеры и улучшенная графическая составляющая - C4
 - [x] Анимации персонажей - C3 ТН
 - [x] Проработка и настройка оружия - C3/С4 ТН(По с4 уточнить написание доп. таски)
+  * https://github.com/absolutez3ro/who-driving/issues/31
 - [x] Ящик патронов - С4 ТН
+  * https://github.com/absolutez3ro/who-driving/issues/39
 - [x] Электроника - С4 ТН
+  * https://github.com/absolutez3ro/who-driving/issues/40
+  * https://github.com/absolutez3ro/who-driving/issues/46
 ---
 
 ## Майлстоун 4 (24.11 - 22.12)
