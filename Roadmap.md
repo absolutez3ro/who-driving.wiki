@@ -88,7 +88,9 @@
 - [x] Доработка оружия (багфиксы, анимации перезарядки)
 - [x] Второй тип врагов (БУС-ИК) и финализация моделей врагов
 - [x] Общая music/sfx система
+   - https://github.com/absolutez3ro/who-driving/issues/62
 - [x] Добавление финальных музыки и звуков
+   - https://github.com/absolutez3ro/who-driving/issues/65
 - [x] FTUE, онбординг
    - https://github.com/absolutez3ro/who-driving/issues/60
    - https://github.com/absolutez3ro/who-driving/issues/84
