@@ -61,20 +61,35 @@
 ---
 
 ## Майлстоун 4 (24.11 - 22.12)
-**Статус:** В работе
+**Статус:** Выполнен
 
-**План:**
+**План/Факт:**
 - [x] "Санитарные дни" после МС3 - важнейшие хотфиксы по итогам МС3
+   - Поиск по ишью: milestone:"МС3 Санитарные дни" (т.к. их было много)
 - [x] Бесперебойность (насколько это возможно) сетевухи
+   - входило в "МС3 Санитарные дни"
 - [x] Финальный HUD
+   - https://github.com/absolutez3ro/who-driving/issues/68
+   - https://github.com/absolutez3ro/who-driving/issues/67
+   - https://github.com/absolutez3ro/who-driving/issues/89
 - [x] Финальное оформление UI главного меню, настроек игры
+   - https://github.com/absolutez3ro/who-driving/issues/91
+   - https://github.com/absolutez3ro/who-driving/issues/85
+   - https://github.com/absolutez3ro/who-driving/issues/86
 - [x] Финальное оформление сцены и UI гаража-прогрессии
+   - https://github.com/absolutez3ro/who-driving/issues/77
 - [x] Финальное оформление виджета QTE
+   - https://github.com/absolutez3ro/who-driving/issues/67
 - [x] Шейдеры и улучшенная графическая составляющая
+   - https://github.com/absolutez3ro/who-driving/issues/80
+   - https://github.com/absolutez3ro/who-driving/issues/63
+   - https://github.com/absolutez3ro/who-driving/issues/73
 - [x] Финализация анимаций и моделей игроков, в частн. перезарядки
-- [x] Доработка оружия (багфиксы, улучшение прогрессии (рекойл), анимации перезарядки)
+- [x] Доработка оружия (багфиксы, анимации перезарядки)
 - [x] Второй тип врагов (БУС-ИК) и финализация моделей врагов
 - [x] Общая music/sfx система
 - [x] Добавление финальных музыки и звуков
 - [x] FTUE, онбординг
+   - https://github.com/absolutez3ro/who-driving/issues/60
+   - https://github.com/absolutez3ro/who-driving/issues/84
 - [x] Финальные балансные правки и тесты
